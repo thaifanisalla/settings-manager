@@ -1,0 +1,52 @@
+{
+    "name": "thaifanisalla/settings-manager",
+    "description": "Laravel settings manager with type casting and per-tenant scoping. Fork of mr-luke/settings-manager with Laravel 11-13 support.",
+    "keywords": [
+        "settings",
+        "manager",
+        "laravel",
+        "multi-tenant"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Łukasz Sitnicki",
+            "email": "lukasz.sitnicki@gmail.com",
+            "role": "Original author"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^10.0|^11.0|^12.0|^13.0",
+        "mr-luke/configuration": "^1.0"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "mockery/mockery": "^1.6",
+        "orchestra/testbench": "^8.0|^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mrluke\\Settings\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mrluke\\Settings\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Mrluke\\Settings\\SettingsServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

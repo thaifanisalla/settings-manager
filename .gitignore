@@ -1,0 +1,10 @@
+/tests-coverage
+/vendor
+.DS_Store
+.env*
+.idea
+.phpunit*
+develop
+result*.svg
+result.xml
+unit-report.xml*
